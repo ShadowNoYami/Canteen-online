@@ -24,8 +24,7 @@
 - [About & Mission](#about--mission)
 - [Problem & Solution](#problem--solution)
 - [Key Features & Built-in Accessibility](#key-features--built-in-accessibility)
-- [Screenshots & Demo](#screenshots--demo)
-- [Tech Stack & Architecture](#tech-stack-and-architecture)
+- [Tech Stack & Architecture](#tech-stack--architecture)
 - [Getting Started](#getting-started)
 - [Target Audience, Business Model & Budget](#target-audience-business-model--budget)
 - [Roadmap](#roadmap)
@@ -87,20 +86,6 @@ Guided by digital accessibility principles (including **WCAG** and **GOST R 5287
 - Kazakh (`kk-KZ`) and English (`en-US`) UI and voice localization.
 - Cached or bundled dish imagery for full offline operation.
 - Formal accessibility audit against **WCAG 2.1** and **GOST R 52872-2019**.
-
----
-
-## Screenshots & Demo
-
-No UI screenshots are committed to the repository yet. Once captured from a physical device or emulator, place them in `docs/screenshots/` and uncomment the table below:
-
-<!--
-| Home & Voice Order | Category & Popular Menu | Dish Details & Allergens | Cart & Pickup Slot | QR Pickup Screen |
-| :---: | :---: | :---: | :---: | :---: |
-| ![Home](docs/screenshots/home.png) | ![Category](docs/screenshots/category.png) | ![Details](docs/screenshots/details.png) | ![Cart](docs/screenshots/cart.png) | ![QR Success](docs/screenshots/qr_success.png) |
--->
-
-*Recommended demo flow for presentations:* toggle `A+` scaling -> enable TTS voice mode -> open a dish to hear allergen warnings -> order a dish by voice -> adjust quantity in cart -> pick a break slot -> show the confirmation QR mockup.
 
 ---
 
@@ -296,7 +281,6 @@ The single Flutter codebase covers both Android and iOS, keeping maintenance cos
 - [О проекте и миссия](#о-проекте-и-миссия)
 - [Проблема и решение](#проблема-и-решение)
 - [Ключевые функции и встроенная инклюзивность](#ключевые-функции-и-встроенная-инклюзивность)
-- [Скриншоты и демо](#скриншоты-и-демо)
 - [Стек технологий и архитектура](#стек-технологий-и-архитектура)
 - [Быстрый старт](#быстрый-старт)
 - [Целевая аудитория, бизнес-модель и бюджет](#целевая-аудитория-бизнес-модель-и-бюджет)
@@ -359,20 +343,6 @@ The single Flutter codebase covers both Android and iOS, keeping maintenance cos
 - Локализация интерфейса и голоса на казахский (`kk-KZ`) и английский (`en-US`) языки.
 - Кэширование или локальные изображения для полноценной работы офлайн.
 - Формальный аудит доступности на соответствие **ГОСТ Р 52872-2019** и **WCAG 2.1**.
-
----
-
-## Скриншоты и демо
-
-В репозитории пока нет скриншотов интерфейса. После съёмки на устройстве или эмуляторе поместите их в `docs/screenshots/` и раскомментируйте таблицу ниже:
-
-<!--
-| Главная и голосовой заказ | Категория и меню | Карточка блюда и аллергены | Корзина и время выдачи | Экран QR-кода |
-| :---: | :---: | :---: | :---: | :---: |
-| ![Главная](docs/screenshots/home.png) | ![Категория](docs/screenshots/category.png) | ![Блюдо](docs/screenshots/details.png) | ![Корзина](docs/screenshots/cart.png) | ![QR-код](docs/screenshots/qr_success.png) |
--->
-
-*Рекомендуемый сценарий демонстрации:* увеличить шрифт кнопкой `A+` -> включить озвучку -> открыть карточку блюда (прозвучат цена и аллергены) -> заказать блюдо голосом -> изменить количество в корзине -> выбрать перемену -> показать экран подтверждения с QR-макетом.
 
 ---
 
@@ -532,7 +502,7 @@ flutter run
 
 ## Автор и академический контекст
 
-- **Автор / Разработчик:** Гафуров Рассул Сухрабович (Rassul Gafurov, GitHub: [@ShadowNoYami](https://github.com/ShadowNoYami))
+- **Автор / Разработчик:** Гафуров Расул Сухрабович (Rassul Gafurov, GitHub: [@ShadowNoYami](https://github.com/ShadowNoYami))
 - **Учебное заведение:** Жамбылский политехнический высший колледж (г. Тараз, Казахстан)
 - **Специальность:** Разработка программного обеспечения
 - **Научный руководитель:** Иманалиева Аида Сабетбаевна
